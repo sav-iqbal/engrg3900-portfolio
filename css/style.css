@@ -355,3 +355,6 @@ main .band.playband{background:var(--r4);color:#fff}
 #semester .in{container-type:inline-size}
 .gallery{grid-auto-rows:calc((100cqi - 36px) / 4)}
 @media(max-width:760px){.gallery{grid-auto-rows:calc((100cqi - 12px) / 2)}}
+
+/* filled-in critic takeaway keeps a dark backing so it reads over the candle photo */
+#critic .reframe{color:#eef6ef;background:rgba(0,0,0,.35);padding:14px 18px;border-radius:14px}
