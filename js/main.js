@@ -34,7 +34,6 @@ document.getElementById('stops').innerHTML=stops.map(([id,label,[x,y]],i)=>{
   return `<a href="#${id}">${flag}${mark}<text x="${x}" y="${last?y-56:up?y+34:y-22}" text-anchor="middle">${label}</text></a>`;
 }).join('');
 document.getElementById('jump').innerHTML=[stops[0],["semester","Semester in pictures"],...stops.slice(1),["play","Climb my mountain"]].map(([id,label])=>`<a href="#${id}">${label}</a>`).join('');
-document.getElementById('str').innerHTML=[1,2,3,4,5].map(n=>`<div class="srow"><div class="n">${n}</div><div class="bar"><div class="ph"><b>To add:</b> strength ${n} and how it shows up</div></div></div>`).join('');
 
 // Pause the looping videos for visitors who prefer reduced motion
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){
